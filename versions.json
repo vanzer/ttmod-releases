@@ -1,5 +1,12 @@
 [
  {
+  "version": "1.13",
+  "date": "2026-12-05T12:53:49Z",
+  "notes": "- Новый дизайн меню мода (TTMod Design System): чистая структура экранов, токены с контрастностью WCAG AA, кликабельные зоны >= 44–48 dp и разделение UI и логики\n- Отдельная кнопка входа «TikTok Mod Settings» в шторке настроек профиля (☰) с поддержкой касания тремя пальцами\n- Новый экран «Скачать и медиа» (качество потока, обход запретов, без водяного знака и очистка кэша /Movies/TTMod)\n- Граничные состояния: Skeleton-загрузка, Empty State при пустом поиске, корректное сокращение длинных строк (truncate / line-clamp) и экран ошибки с восстановлением",
+  "apk": "https://github.com/vanzer/ttmod-releases/releases/download/v1.13/tiktok-ttmod-1.13.apk",
+  "size": 244115083
+ },
+ {
   "version": "1.12",
   "date": "2026-12-04T23:16:47Z",
   "notes": "- Исправлено удаление водяных знаков с фото в TikTok 48.0.15 (санитация PhotoModeImageUrlModel при создании/копировании, getPhotoModeImageList и getImagePostCover)\n- Исправлены видео-хуки NoWatermark и Downloads для TikTok 48.0.15 (getPreventDownload$common_model_release, getUIAlikeDownloadAddr, getDownloadWithoutWatermark, needTTSWatermarkWhenDownload, playAddrBytevc1Value)\n- Исправлена запись прямых эфиров (Live): корректное чтение LiveCoreSDKData.pullData.streamData\n- Улучшено обновление внутри TikTok: сохранение ожидающего APK при перезапуске процесса после выдачи разрешения «Установка неизвестных приложений», устранение утечек сессий PackageInstaller и троттлинг UI при скачивании",
